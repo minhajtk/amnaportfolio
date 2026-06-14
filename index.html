@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Amna Iqbal - Customer Service Professional & IT Student. Highly motivated and customer-focused." />
+    <title>Amna Iqbal | Customer Service Professional & IT Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>AI<span class="logo-bracket">/&gt;</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-blob hero-blob--1"></div>
+      <div class="hero-blob hero-blob--2"></div>
+      <div class="hero-blob hero-blob--3"></div>
+      <canvas id="particleCanvas"></canvas>
+      <div class="hero-content">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Amna Iqbal</h1>
+        <div class="hero-typewriter">
+          <span class="typewriter-prefix">I am a </span>
+          <span class="typewriter-text" id="typewriterText"></span>
+          <span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-description">
+          Motivated and customer-focused professional seeking a position in <strong>Customer Service</strong> to leverage strong communication skills, client satisfaction, and IT expertise. Pursuing Advanced Diploma in Software Engineering at Aptech.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary"><i class="fas fa-folder"></i> View Projects</a>
+          <a href="#contact" class="btn btn--outline"><i class="fas fa-envelope"></i> Hire Me</a>
+          <a href="./Amna_Iqbal_Resume.docx" download class="btn btn--secondary" id="downloadCv"><i class="fas fa-download"></i> Download CV</a>
+        </div>
+        <div class="hero-socials">
+          <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:a.amnaiqbal08@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner"><i class="fas fa-user avatar-icon"></i></div>
+          <div class="float-badge float-badge--php">HTML5</div>
+          <div class="float-badge float-badge--react"><i class="fab fa-css3-alt"></i></div>
+          <div class="float-badge float-badge--mysql">SQL</div>
+          <div class="float-badge float-badge--flutter"><i class="fab fa-js-square"></i></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down"><span class="scroll-dot"></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Who I Am</p>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card" data-aos="fade-right">
+            <div class="about-image-wrapper">
+              <div class="about-avatar"><i class="fas fa-user-graduate"></i></div>
+              <div class="about-badge"><i class="fas fa-book-reader"></i><span>IT Student</span></div>
+            </div>
+          </div>
+          <div class="about-content" data-aos="fade-left">
+            <h3 class="about-subtitle">Customer Service Professional &amp; IT Student</h3>
+            <p class="about-text">I am a motivated and customer-focused professional dedicated to providing high-quality support and problem resolution. I am seeking a position in customer service to leverage my strong communication skills, commitment to client satisfaction, and passion for helping customers to enhance company success.</p>
+            <p class="about-text">Alongside my customer service focus, I am pursuing an Advanced Diploma in Software Engineering (ADSE) at Aptech North Nazimabad Center, building a strong foundation in modern web technologies, database management, and software principles.</p>
+            <div class="about-info-grid">
+              <div class="info-item"><i class="fas fa-graduation-cap"></i><div><span class="info-label">Education</span><span class="info-value">BAMM PECH'S &amp; Aptech</span></div></div>
+              <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><span class="info-label">Location</span><span class="info-value">Karachi, Pakistan</span></div></div>
+              <div class="info-item"><i class="fas fa-briefcase"></i><div><span class="info-label">Role</span><span class="info-value">Customer Service &amp; IT Support</span></div></div>
+              <div class="info-item"><i class="fas fa-code"></i><div><span class="info-label">Specialization</span><span class="info-value">Client Relations &amp; IT</span></div></div>
+            </div>
+            <a href="#contact" class="btn btn--primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">What I Know</p>
+          <h2 class="section-title">Skills &amp; <span class="text-gradient">Abilities</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="skills-grid">
+          <!-- Professional Skills -->
+          <div class="skill-category" data-aos="fade-up">
+            <div class="skill-category-header"><i class="fas fa-user-cog"></i><h3>Professional &amp; Soft Skills</h3></div>
+            <div class="skills-list">
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-comments"></i><span>Communication</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="95"><div class="skill-fill"></div></div><span class="skill-percent">95%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-lightbulb"></i><span>Problem Solving</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="90"><div class="skill-fill"></div></div><span class="skill-percent">90%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-clock"></i><span>Time Management</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="88"><div class="skill-fill"></div></div><span class="skill-percent">88%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-users"></i><span>Team Collaboration</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="92"><div class="skill-fill"></div></div><span class="skill-percent">92%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-sync-alt"></i><span>Adaptability</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="90"><div class="skill-fill"></div></div><span class="skill-percent">90%</span></div></div>
+            </div>
+          </div>
+          <!-- IT & Tech -->
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category-header"><i class="fas fa-laptop-code"></i><h3>IT &amp; Web Technologies</h3></div>
+            <div class="skills-list">
+              <div class="skill-item"><div class="skill-info"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="90"><div class="skill-fill"></div></div><span class="skill-percent">90%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="88"><div class="skill-fill"></div></div><span class="skill-percent">88%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="78"><div class="skill-fill"></div></div><span class="skill-percent">78%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-database" style="color:#f29111"></i><span>SQL &amp; Databases</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="82"><div class="skill-fill"></div></div><span class="skill-percent">82%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-window-maximize" style="color:#0077b6"></i><span>MS Office Suite</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="92"><div class="skill-fill"></div></div><span class="skill-percent">92%</span></div></div>
+            </div>
+          </div>
+          <!-- Aptech Modules -->
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category-header"><i class="fas fa-award"></i><h3>Academic Progress</h3></div>
+            <div class="skills-list">
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-check-circle" style="color:#2ec4b6"></i><span>CPISM Module</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="100"><div class="skill-fill"></div></div><span class="skill-percent">100%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-check-circle" style="color:#2ec4b6"></i><span>DISM Module</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="100"><div class="skill-fill"></div></div><span class="skill-percent">100%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-check-circle" style="color:#2ec4b6"></i><span>HDSE-I Module</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="100"><div class="skill-fill"></div></div><span class="skill-percent">100%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-check-circle" style="color:#2ec4b6"></i><span>HDSE-II Module</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="100"><div class="skill-fill"></div></div><span class="skill-percent">100%</span></div></div>
+              <div class="skill-item"><div class="skill-info"><i class="fas fa-spinner fa-spin" style="color:#e71d36"></i><span>ADSE-I (Ongoing)</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-level="85"><div class="skill-fill"></div></div><span class="skill-percent">85%</span></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="tech-orbs-row" data-aos="fade-up">
+          <div class="tech-orb"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+          <div class="tech-orb"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+          <div class="tech-orb"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+          <div class="tech-orb"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+          <div class="tech-orb"><i class="fas fa-database" style="color:#cc2927;font-size:2rem"></i><span>SQL Server</span></div>
+          <div class="tech-orb"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+          <div class="tech-orb"><i class="fas fa-comments" style="color:#3a86ff;font-size:2rem"></i><span>Communication</span></div>
+          <div class="tech-orb"><i class="fas fa-lightbulb" style="color:#ffbe0b;font-size:2rem"></i><span>Problem Solving</span></div>
+          <div class="tech-orb"><i class="fas fa-users" style="color:#ff006e;font-size:2rem"></i><span>Collaboration</span></div>
+          <div class="tech-orb"><i class="fas fa-clock" style="color:#8338ec;font-size:2rem"></i><span>Time Mgmt</span></div>
+          <div class="tech-orb"><i class="fas fa-sync" style="color:#fb5607;font-size:2rem"></i><span>Adaptability</span></div>
+          <div class="tech-orb"><i class="fas fa-laptop" style="color:#06d6a0;font-size:2rem"></i><span>IT Systems</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section teaching" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">My Journey</p>
+          <h2 class="section-title">Education &amp; <span class="text-gradient">Timeline</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <!-- Aptech -->
+        <div class="teaching-hero-card" data-aos="fade-up">
+          <div class="teaching-hero-left">
+            <div class="teaching-logo"><i class="fas fa-user-graduate"></i></div>
+            <div class="teaching-hero-content">
+              <h3>Advanced Diploma in Software Engineering (ADSE)</h3>
+              <p class="teaching-company"><i class="fas fa-university"></i> Aptech North Nazimabad Center</p>
+              <p class="teaching-duration"><i class="fas fa-calendar-alt"></i> 2024 - 2027 &nbsp;|&nbsp; Ongoing Student</p>
+              <p class="teaching-desc">Enrolled in a comprehensive software engineering diploma sequence. Focus areas include computer systems, programming fundamentals, web application design, database engineering, and advanced software architectures.</p>
+            </div>
+          </div>
+          <div class="teaching-stats">
+            <div class="stat-bubble"><span class="stat-num">2027</span><span class="stat-label">Completion Year</span></div>
+            <div class="stat-bubble"><span class="stat-num">5</span><span class="stat-label">Diploma Levels</span></div>
+            <div class="stat-bubble"><span class="stat-num">ADSE</span><span class="stat-label">Credentials</span></div>
+          </div>
+        </div>
+        <!-- PECH College -->
+        <div class="teaching-hero-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="teaching-hero-left">
+            <div class="teaching-logo" style="background: linear-gradient(135deg,#00b4d8,#0077b6);"><i class="fas fa-school"></i></div>
+            <div class="teaching-hero-content">
+              <h3>Government College For Women (HSC)</h3>
+              <p class="teaching-company"><i class="fas fa-university"></i> BAMM PECH'S Govt College For Women</p>
+              <p class="teaching-duration"><i class="fas fa-calendar-alt"></i> 2025 - 2027 &nbsp;|&nbsp; Intermediate</p>
+              <p class="teaching-desc">Pursuing intermediate college education with a curriculum focused on preparing for higher academic success, leadership roles, and community support.</p>
+            </div>
+          </div>
+          <div class="teaching-stats">
+            <div class="stat-bubble"><span class="stat-num">HSC</span><span class="stat-label">Level</span></div>
+            <div class="stat-bubble"><span class="stat-num">PECH'S</span><span class="stat-label">College</span></div>
+          </div>
+        </div>
+        <!-- Shaheen Public School -->
+        <div class="teaching-hero-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="teaching-hero-left">
+            <div class="teaching-logo" style="background: linear-gradient(135deg,#7b7fb5,#4e5285);"><i class="fas fa-graduation-cap"></i></div>
+            <div class="teaching-hero-content">
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="teaching-company"><i class="fas fa-school"></i> Shaheen Public English Cambridge School</p>
+              <p class="teaching-duration"><i class="fas fa-calendar-alt"></i> 2023 - 2025 &nbsp;|&nbsp; Completed</p>
+              <p class="teaching-desc">Completed secondary school education with strong emphasis on general science, english communication, mathematics, and introductory computing basics.</p>
+            </div>
+          </div>
+          <div class="teaching-stats">
+            <div class="stat-bubble"><span class="stat-num">SSC</span><span class="stat-label">Level</span></div>
+            <div class="stat-bubble"><span class="stat-num">Shaheen</span><span class="stat-label">Public School</span></div>
+          </div>
+        </div>
+        <h3 class="teaching-techs-title" data-aos="fade-up">Academic &amp; IT Credentials</h3>
+        <div class="teaching-techs-grid">
+          <div class="teach-card" data-aos="zoom-in" data-aos-delay="0">
+            <div class="teach-card-icon teach-card-icon--php"><i class="fas fa-certificate"></i></div>
+            <h4>CPISM</h4>
+            <p>Certified Professional in Information Systems Management. Core computing & office automation foundations.</p>
+            <div class="teach-tags"><span>IT Basics</span><span>Office Automation</span><span>Computers</span></div>
+          </div>
+          <div class="teach-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="teach-card-icon teach-card-icon--react"><i class="fas fa-file-code"></i></div>
+            <h4>DISM</h4>
+            <p>Diploma in Information Systems Management. Focus on front-end web design and programming logic.</p>
+            <div class="teach-tags"><span>Web Logic</span><span>HTML/CSS</span><span>IT Management</span></div>
+          </div>
+          <div class="teach-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="teach-card-icon teach-card-icon--mysql"><i class="fas fa-database"></i></div>
+            <h4>HDSE-I</h4>
+            <p>Higher Diploma in Software Engineering - Part I. Database systems design and SQL programming techniques.</p>
+            <div class="teach-tags"><span>SQL Databases</span><span>Relational Design</span><span>Queries</span></div>
+          </div>
+          <div class="teach-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="teach-card-icon teach-card-icon--mongo"><i class="fas fa-server"></i></div>
+            <h4>HDSE-II</h4>
+            <p>Higher Diploma in Software Engineering - Part II. Server-side programming and web application development.</p>
+            <div class="teach-tags"><span>Web Apps</span><span>Backend Dev</span><span>Scripting</span></div>
+          </div>
+          <div class="teach-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="teach-card-icon teach-card-icon--flutter"><i class="fas fa-code-branch"></i></div>
+            <h4>ADSE-I</h4>
+            <p>Advanced Diploma in Software Engineering - Part I. Advanced software engineering practices and patterns.</p>
+            <div class="teach-tags"><span>Patterns</span><span>Advanced Dev</span><span>Engineering</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">My Work</p>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1: Mountainering -->
+          <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+              <img src="Mountaineering.png" alt="Mountainering project preview" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+              <div class="project-overlay">
+                <a
+                  class="project-link"
+                  href="https://mountainering.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Mountainering Website"
+                  title="Visit Website"
+                >
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-techs">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-title">Mountainering</div>
+              <div class="project-desc">A modern mountain-themed website with responsive layout and interactive UI.</div>
+              <a
+                href="https://mountainering.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary"
+                style="margin-top: 14px; padding: 10px 18px;"
+              >
+                <i class="fas fa-globe"></i> Visit Website
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2: Primefit -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-image">
+              <img src="PrimeFit.png" alt="Primefit project preview" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+              <div class="project-overlay">
+                <a
+                  class="project-link"
+                  href="https://primefit-livid.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Primefit Website"
+                  title="Visit Website"
+                >
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-techs">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-title">Primefit</div>
+              <div class="project-desc">A clean fitness-focused landing experience designed for performance and clarity.</div>
+              <a
+                href="https://primefit-livid.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary"
+                style="margin-top: 14px; padding: 10px 18px;"
+              >
+                <i class="fas fa-globe"></i> Visit Website
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Let's Connect</p>
+          <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <h3>Let's work together!</h3>
+            <p>Whether you have a job opportunity, a project to discuss, or just want to say hello — feel free to get in touch!</p>
+            <div class="contact-cards">
+              <div class="contact-card"><div class="contact-card-icon"><i class="fas fa-envelope"></i></div><div><span class="contact-card-label">Email</span><a href="mailto:a.amnaiqbal08@gmail.com" class="contact-card-value">a.amnaiqbal08@gmail.com</a></div></div>
+              <div class="contact-card"><div class="contact-card-icon"><i class="fas fa-phone"></i></div><div><span class="contact-card-label">Phone</span><a href="tel:03211272653" class="contact-card-value">03211272653</a></div></div>
+              <div class="contact-card"><div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div><div><span class="contact-card-label">LinkedIn</span><a href="#" class="contact-card-value">linkedin.com/in/amna-iqbal</a></div></div>
+              <div class="contact-card"><div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div><div><span class="contact-card-label">Location</span><span class="contact-card-value">Orangi Town, Karachi, Pakistan</span></div></div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper" data-aos="fade-left">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group"><label for="name">Full Name</label><div class="input-wrapper"><i class="fas fa-user"></i><input type="text" id="name" name="name" placeholder="John Doe" required /></div></div>
+                <div class="form-group"><label for="email">Email Address</label><div class="input-wrapper"><i class="fas fa-envelope"></i><input type="email" id="email" name="email" placeholder="john@example.com" required /></div></div>
+              </div>
+              <div class="form-group"><label for="subject">Subject</label><div class="input-wrapper"><i class="fas fa-tag"></i><input type="text" id="subject" name="subject" placeholder="Project Inquiry" required /></div></div>
+              <div class="form-group"><label for="message">Message</label><div class="input-wrapper input-wrapper--textarea"><i class="fas fa-comment-alt"></i><textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea></div></div>
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+              </button>
+              <div class="form-success hidden" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>AI<span class="logo-bracket">/&gt;</span></a>
+            <p>Customer Service Professional &amp; IT Student</p>
+          </div>
+          <div class="footer-links">
+            <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+            <a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+          </div>
+          <div class="footer-socials">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:a.amnaiqbal08@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="currentYear"></span> Amna Iqbal. Crafted with <i class="fas fa-heart" style="color:#e55353"></i> in Karachi, Pakistan.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+    <script src="js/main.js"></script>
+  </body>
+</html>
